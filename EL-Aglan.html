@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<meta name="description"
+content="تمور آل عجلان - أجود أنواع البلح والتمور بأوزان وأسعار مختلفة.">
+
+<meta name="theme-color" content="#120802">
+
+<title>تمور آل عجلان | طعم الطبيعة</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0
+}
+
+html{
+scroll-behavior:smooth
+}
+
+body{
+font-family:Tahoma,Arial,sans-serif;
+background:#090402;
+color:#fff;
+min-height:100vh;
+overflow-x:hidden
+}
+
+body.no-scroll{
+overflow:hidden
+}
+
+:root{
+--gold:#f6c453;
+--gold2:#bd7c17;
+--border:rgba(246,196,83,.22)
+}
+
+button,input,a{
+font-family:inherit
+}
+
+a{
+color:inherit
+}
+
+.page-bg{
+position:fixed;
+inset:0;
+z-index:-5;
+background:
+linear-gradient(rgba(15,7,2,.58),rgba(15,7,2,.88)),
+url("https://png.pngtree.com/background/20250122/original/pngtree-dates-sweet-food-islamic-holidays-decoration-ramadan-kareem-eid-mubarak-background-picture-image_16233606.jpg")
+center/cover fixed
+}
+
+.flying-dates{
+position:fixed;
+inset:0;
+z-index:-2;
+pointer-events:none;
+overflow:hidden
+}
+
+.flying-date{
+position:absolute;
+width:48px;
+height:72px;
+border-radius:48% 52% 48% 52%/58% 58% 42% 42%;
+background:
+radial-gradient(
+ellipse at 35% 25%,
+#d99a38,
+#a85b16 25%,
+#632b08 60%,
+#321303
+);
+box-shadow:
+inset -8px -10px 12px #0008,
+inset 7px 5px 10px #ffd26440,
+0 10px 25px #000a;
+opacity:.6;
+animation:fly 13s linear infinite
+}
+
+@keyframes fly{
+0%{
+transform:translateY(115vh) rotate(-20deg);
+opacity:0
+}
+10%{opacity:.7}
+50%{
+transform:translate(70px,45vh) rotate(60deg)
+}
+100%{
+transform:translate(-90px,-20vh) rotate(160deg);
+opacity:0
+}
+}
+
+.date1{left:5%}
+.date2{left:17%;animation-duration:17s}
+.date3{left:30%;width:35px;height:54px;animation-duration:11s}
+.date4{left:43%;animation-duration:15s}
+.date5{left:57%;animation-duration:12s}
+.date6{left:70%;width:65px;height:92px;animation-duration:19s}
+.date7{left:83%;width:38px;height:58px;animation-duration:10s}
+
+header{
+padding:18px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid var(--border);
+background:#0a050278;
+backdrop-filter:blur(15px);
+position:sticky;
+top:0;
+z-index:100
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+color:var(--gold);
+font-size:22px;
+font-weight:bold
+}
+
+.logo-icon{
+width:44px;
+height:44px;
+display:grid;
+place-items:center;
+border-radius:50%;
+background:linear-gradient(135deg,var(--gold),#a96813);
+color:#241205;
+font-size:23px
+}
+
+.nav{
+display:flex;
+gap:22px
+}
+
+.nav a{
+text-decoration:none;
+color:#eee4d8;
+font-size:14px
+}
+
+.nav a:hover{
+color:var(--gold)
+}
+
+.header-status{
+display:flex;
+gap:8px;
+align-items:center
+}
+
+.status-dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:#25d366;
+box-shadow:0 0 15px #25d366
+}
+
+.hero{
+min-height:calc(100vh - 80px);
+display:grid;
+place-items:center;
+padding:70px 20px 90px
+}
+
+.hero-content{
+width:100%;
+max-width:950px;
+text-align:center;
+padding:60px 35px;
+background:linear-gradient(145deg,#ffffff1c,#ffffff06);
+border:1px solid #f6c4534d;
+border-radius:35px;
+backdrop-filter:blur(13px);
+box-shadow:0 30px 80px #0009
+}
+
+.hero-badge{
+display:inline-flex;
+padding:10px 20px;
+margin-bottom:22px;
+border-radius:50px;
+color:var(--gold);
+background:#f6c4531c;
+border:1px solid #f6c4534d;
+font-weight:bold
+}
+
+.hero h1{
+font-size:clamp(42px,7vw,78px);
+color:var(--gold);
+margin-bottom:18px
+}
+
+.hero h1 span{
+color:#fff
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:#eee4d8;
+font-size:clamp(18px,2.5vw,23px);
+line-height:1.9
+}
+
+.hero-buttons{
+margin-top:32px;
+display:flex;
+justify-content:center;
+gap:14px;
+flex-wrap:wrap
+}
+
+.main-btn,.whatsapp-main{
+padding:15px 30px;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+text-decoration:none
+}
+
+.main-btn{
+background:linear-gradient(135deg,var(--gold),var(--gold2));
+color:#241205
+}
+
+.whatsapp-main{
+background:#25d36620;
+border:1px solid #25d36670;
+color:#62ed93
+}
+
+.stats{
+max-width:850px;
+margin:38px auto 0;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px
+}
+
+.stat{
+padding:18px;
+border-radius:18px;
+background:#0000003b;
+border:1px solid #fff1;
+text-align:center
+}
+
+.stat strong{
+display:block;
+color:var(--gold);
+font-size:22px;
+margin-bottom:5px
+}
+
+.stat span{
+font-size:12px;
+color:#d9d0c5
+}
+
+.section{
+padding:90px 6%;
+position:relative;
+z-index:2
+}
+
+.section-head{
+text-align:center;
+max-width:750px;
+margin:0 auto 42px
+}
+
+.eyebrow{
+color:var(--gold);
+font-weight:bold;
+font-size:14px;
+margin-bottom:10px
+}
+
+.section-head h2{
+font-size:clamp(30px,5vw,48px);
+margin-bottom:12px
+}
+
+.section-head p{
+color:#cfc4b8;
+line-height:1.9
+}
+
+.about-grid{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:22px
+}
+
+.info-card{
+padding:32px;
+border-radius:28px;
+background:linear-gradient(145deg,#ffffff17,#ffffff06);
+border:1px solid var(--border)
+}
+
+.info-card h3{
+color:var(--gold);
+margin-bottom:12px;
+font-size:25px
+}
+
+.info-card p{
+color:#ded5cb;
+line-height:2
+}
+
+.checks{
+display:grid;
+gap:12px;
+margin-top:18px
+}
+
+.check{
+padding:13px;
+border-radius:15px;
+background:#0003;
+color:#eee4d8
+}
+
+.check b{
+color:var(--gold)
+}
+
+.products-section{
+background:#0002
+}
+
+.products-grid{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:24px
+}
+
+.product-card{
+overflow:hidden;
+background:linear-gradient(145deg,#ffffff17,#ffffff08);
+border:1px solid var(--border);
+border-radius:28px;
+box-shadow:0 20px 50px #0006;
+transition:.3s
+}
+
+.product-card:hover{
+transform:translateY(-5px);
+border-color:#f6c4538c
+}
+
+.product-image-box{
+position:relative;
+padding:18px;
+text-align:center;
+background:radial-gradient(circle,#f6c45320,transparent 65%)
+}
+
+.product-image{
+width:100%;
+height:300px;
+object-fit:contain;
+border-radius:20px;
+cursor:zoom-in;
+filter:drop-shadow(0 15px 25px #0007)
+}
+
+.product-placeholder{
+height:300px;
+display:grid;
+place-items:center;
+font-size:100px
+}
+
+.product-badge{
+position:absolute;
+top:25px;
+right:25px;
+padding:7px 13px;
+border-radius:30px;
+background:linear-gradient(135deg,var(--gold),#a96813);
+color:#241205;
+font-size:12px;
+font-weight:bold;
+z-index:2
+}
+
+.product-content{
+padding:5px 22px 24px
+}
+
+.product-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:10px
+}
+
+.product-title{
+color:var(--gold);
+font-size:25px
+}
+
+.stock{
+font-size:11px;
+color:#65e998;
+border:1px solid #25d3664d;
+padding:5px 9px;
+border-radius:20px
+}
+
+.stock.out{
+color:#ff7777;
+border-color:#ff77775a
+}
+
+.product-desc{
+color:#c9bfb3;
+margin:8px 0 15px;
+font-size:14px
+}
+
+.product-details{
+display:flex;
+flex-direction:column;
+gap:10px
+}
+
+.detail{
+display:flex;
+align-items:center;
+gap:8px;
+padding:11px 13px;
+border-radius:14px;
+background:#0003;
+color:#e8dfd5
+}
+
+.detail strong{
+color:var(--gold)
+}
+
+.detail-icon{
+width:27px;
+height:27px;
+display:grid;
+place-items:center;
+border-radius:50%;
+background:#f6c45320
+}
+
+.price-box{
+margin:14px 0 4px;
+padding:14px 16px;
+border-radius:18px;
+background:linear-gradient(135deg,#f6c45326,#bd7c1710);
+border:1px solid #f6c45359;
+display:flex;
+align-items:center;
+justify-content:space-between
+}
+
+.price-label{
+padding:7px 11px;
+border-radius:30px;
+background:linear-gradient(135deg,#f6c453,#bd7c17);
+color:#241205;
+font-size:12px;
+font-weight:bold
+}
+
+.product-price{
+font-size:22px;
+font-weight:bold
+}
+
+.product-actions{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:16px
+}
+
+.add-btn,.order-btn{
+width:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+padding:13px;
+border-radius:15px;
+font-weight:bold;
+font-size:15px;
+cursor:pointer;
+border:0
+}
+
+.add-btn{
+border:1px solid #f6c45359;
+background:#f6c4531a;
+color:var(--gold)
+}
+
+.order-btn{
+background:linear-gradient(135deg,#25d366,#169b4a);
+color:#fff
+}
+
+.add-btn:disabled,.order-btn:disabled{
+opacity:.45;
+cursor:not-allowed
+}
+
+.empty-msg{
+text-align:center;
+grid-column:1/-1;
+padding:50px;
+color:#cfc4b8;
+background:#0003;
+border-radius:20px
+}
+
+.reviews{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px
+}
+
+.review{
+padding:25px;
+border-radius:25px;
+background:#ffffff0f;
+border:1px solid #f6c4532e
+}
+
+.stars{
+color:var(--gold);
+font-size:20px;
+margin-bottom:12px
+}
+
+.review p{
+color:#ddd3c8;
+line-height:1.9
+}
+
+.review strong{
+display:block;
+margin-top:15px
+}
+
+.contact-box{
+max-width:850px;
+margin:auto;
+text-align:center;
+padding:45px 25px;
+border-radius:30px;
+background:linear-gradient(145deg,#ffffff17,#ffffff06);
+border:1px solid var(--border)
+}
+
+.contact-box h2{
+font-size:36px;
+color:var(--gold);
+margin-bottom:12px
+}
+
+.contact-box p{
+color:#d6ccc1;
+line-height:1.9;
+margin-bottom:22px
+}
+
+.contact-btn{
+display:inline-flex;
+padding:15px 28px;
+border-radius:50px;
+background:#25d366;
+text-decoration:none;
+font-weight:bold
+}
+
+.cart-btn{
+position:fixed;
+right:20px;
+bottom:20px;
+z-index:3000;
+width:60px;
+height:60px;
+border-radius:50%;
+border:1px solid #f6c45366;
+background:linear-gradient(135deg,var(--gold),var(--gold2));
+font-size:25px;
+cursor:pointer
+}
+
+.cart-count{
+position:absolute;
+top:-5px;
+left:-5px;
+min-width:23px;
+height:23px;
+border-radius:50%;
+background:#e53935;
+color:#fff;
+font-size:12px;
+display:grid;
+place-items:center
+}
+
+.cart-panel{
+position:fixed;
+inset:0;
+z-index:10000;
+display:none;
+background:#000c;
+backdrop-filter:blur(6px);
+padding:20px
+}
+
+.cart-panel.show{
+display:flex;
+align-items:center;
+justify-content:center
+}
+
+.cart-box{
+width:min(500px,100%);
+max-height:90vh;
+overflow:auto;
+border-radius:28px;
+background:#160a04;
+border:1px solid var(--border);
+padding:25px
+}
+
+.cart-head{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px
+}
+
+.cart-head h2{
+color:var(--gold)
+}
+
+.close-cart{
+width:42px;
+height:42px;
+border:0;
+border-radius:50%;
+background:#f6c45320;
+color:#fff;
+font-size:22px
+}
+
+.cart-item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:10px;
+padding:14px;
+border-radius:15px;
+background:#ffffff0d;
+margin-bottom:10px
+}
+
+.cart-item-info{
+flex:1
+}
+
+.cart-item-info strong{
+color:var(--gold)
+}
+
+.cart-item-info small{
+display:block;
+color:#c7bbae;
+margin-top:5px
+}
+
+.qty{
+display:flex;
+align-items:center;
+gap:8px
+}
+
+.qty button{
+width:30px;
+height:30px;
+border-radius:50%;
+border:1px solid var(--border);
+background:#f6c4531a;
+color:var(--gold)
+}
+
+.remove-item{
+background:#a92929!important;
+color:#fff!important
+}
+
+.cart-total{
+margin-top:18px;
+padding:15px;
+border-radius:15px;
+background:#f6c45314;
+color:var(--gold);
+font-weight:bold;
+display:flex;
+justify-content:space-between
+}
+
+.checkout{
+width:100%;
+margin-top:12px;
+border:0;
+padding:15px;
+border-radius:15px;
+background:#25d366;
+color:#fff;
+font-weight:bold;
+font-size:16px
+}
+
+.cart-empty{
+text-align:center;
+padding:30px;
+color:#c9bfb3
+}
+
+.cart-form{
+display:grid;
+gap:10px;
+margin-top:16px
+}
+
+.cart-form input{
+width:100%;
+padding:13px;
+border-radius:12px;
+border:1px solid #f6c45340;
+background:#0005;
+color:#fff;
+outline:0
+}
+
+.cart-form label{
+font-size:13px;
+color:#ddd
+}
+
+.image-viewer{
+position:fixed;
+inset:0;
+z-index:20000;
+display:none;
+align-items:center;
+justify-content:center;
+padding:25px;
+background:#000f
+}
+
+.image-viewer.show{
+display:flex
+}
+
+.viewer-image{
+max-width:95%;
+max-height:90vh;
+object-fit:contain;
+border-radius:18px
+}
+
+.viewer-close{
+position:fixed;
+top:20px;
+right:20px;
+width:48px;
+height:48px;
+border:0;
+border-radius:50%;
+background:#bd7c17;
+color:#fff;
+font-size:28px
+}
+
+.floating-whatsapp{
+position:fixed;
+left:20px;
+bottom:20px;
+z-index:2999;
+width:58px;
+height:58px;
+display:grid;
+place-items:center;
+border-radius:50%;
+background:#25d366;
+color:#fff;
+text-decoration:none;
+font-size:28px
+}
+
+.top-btn{
+position:fixed;
+right:20px;
+bottom:90px;
+z-index:2999;
+width:45px;
+height:45px;
+border:1px solid #f6c4534d;
+border-radius:50%;
+background:#140a04cc;
+color:var(--gold);
+cursor:pointer;
+opacity:0;
+visibility:hidden
+}
+
+.top-btn.show{
+opacity:1;
+visibility:visible
+}
+
+footer{
+padding:35px 20px;
+text-align:center;
+border-top:1px solid #f6c4531f;
+color:#a99e91;
+font-size:13px;
+background:#0006
+}
+
+footer strong{
+color:var(--gold)
+}
+
+@media(max-width:800px){
+
+header{padding:14px 18px}
+.nav{display:none}
+.hero{padding:35px 12px 55px}
+.hero-content{padding:42px 18px;border-radius:25px}
+.hero h1{font-size:40px}
+.stats{grid-template-columns:repeat(2,1fr)}
+.section{padding:65px 15px}
+.about-grid,.products-grid{grid-template-columns:1fr}
+.reviews{grid-template-columns:1fr}
+.product-image,.product-placeholder{height:250px}
+.product-actions{grid-template-columns:1fr}
+.floating-whatsapp{left:15px;bottom:15px}
+.cart-btn{right:15px;bottom:15px}
+
+}
+
+@media(max-width:500px){
+
+.hero h1{font-size:34px}
+.product-top{
+align-items:flex-start;
+flex-direction:column
+}
+.product-price{font-size:19px}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page-bg"></div>
+
+<div class="flying-dates">
+<i class="flying-date date1"></i>
+<i class="flying-date date2"></i>
+<i class="flying-date date3"></i>
+<i class="flying-date date4"></i>
+<i class="flying-date date5"></i>
+<i class="flying-date date6"></i>
+<i class="flying-date date7"></i>
+</div>
+
+<header>
+
+<div class="logo">
+<div class="logo-icon">🌴</div>
+<span>تمور آل عجلان</span>
+</div>
+
+<nav class="nav">
+<a href="#home">الرئيسية</a>
+<a href="#about">عنّا</a>
+<a href="#products">المنتجات</a>
+<a href="#reviews">آراء العملاء</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+
+<div class="header-status">
+<span class="status-dot"></span>
+متاحين الآن
+</div>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="hero-badge">
+🌴 جودة من قلب الواحات
+</div>
+
+<h1>
+تمور <span>آل عجلان</span>
+</h1>
+
+<p>
+أجود أنواع البلح والتمور، مختارة بعناية لتوصلك بأفضل طعم وأعلى جودة.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#products" class="main-btn">
+🛒 تصفح المنتجات
+</a>
+
+<a href="https://wa.me/201000000000"
+target="_blank"
+class="whatsapp-main">
+💬 تواصل واتساب
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<strong id="heroProductsCount">0</strong>
+<span>منتج ظاهر</span>
+</div>
+
+<div class="stat">
+<strong>100%</strong>
+<span>جودة</span>
+</div>
+
+<div class="stat">
+<strong>⭐</strong>
+<span>رضا العملاء</span>
+</div>
+
+<div class="stat">
+<strong>🚚</strong>
+<span>توصيل</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<div class="section-head">
+
+<div class="eyebrow">من نحن</div>
+
+<h2>طعم أصيل وجودة مضمونة</h2>
+
+<p>
+في تمور آل عجلان نهتم بتقديم أفضل أنواع البلح والتمور بجودة ممتازة وأسعار مناسبة.
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<div class="info-card">
+
+<h3>🌴 اختيار بعناية</h3>
+
+<p>
+نختار منتجاتنا بعناية ونحرص على تقديم التمور بأفضل جودة ممكنة.
+</p>
+
+<div class="checks">
+
+<div class="check">
+✅ <b>جودة ممتازة</b> في كل منتج
+</div>
+
+<div class="check">
+📦 <b>تغليف آمن</b> للحفاظ على المنتج
+</div>
+
+<div class="check">
+🚚 <b>توصيل سريع</b> حسب المتاح
+</div>
+
+</div>
+
+</div>
+
+<div class="info-card">
+
+<h3>💛 هدفنا رضاك</h3>
+
+<p>
+هدفنا إن كل طلب يوصلك بالجودة والطعم اللي تتوقعه، مع خدمة سهلة وسريعة.
+</p>
+
+<div class="checks">
+
+<div class="check">
+⭐ <b>أسعار واضحة</b> بدون تعقيد
+</div>
+
+<div class="check">
+💬 <b>خدمة عملاء</b> للتواصل والاستفسار
+</div>
+
+<div class="check">
+🛒 <b>طلب سهل</b> من خلال الموقع
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section products-section" id="products">
+
+<div class="section-head">
+
+<div class="eyebrow">منتجاتنا</div>
+
+<h2>اختار تمورك المفضلة 🌴</h2>
+
+<p>
+المنتجات والأسعار والمخزون يتم تحميلها مباشرة من لوحة الإدارة.
+</p>
+
+</div>
+
+<div class="products-grid" id="productsGrid">
+
+<div class="empty-msg">
+⏳ جاري تحميل المنتجات...
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="reviews">
+
+<div class="section-head">
+
+<div class="eyebrow">آراء العملاء</div>
+
+<h2>عملاؤنا يقولون</h2>
+
+</div>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>جودة ممتازة والطعم جميل جدًا، والطلب كان سهل.</p>
+<strong>عميل تمور آل عجلان</strong>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>البلح وصل بشكل ممتاز والتغليف كويس جدًا.</p>
+<strong>عميل تمور آل عجلان</strong>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>الأسعار واضحة والمنتج يستاهل التجربة.</p>
+<strong>عميل تمور آل عجلان</strong>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<div class="contact-box">
+
+<h2>تواصل معنا 💬</h2>
+
+<p>
+لو عندك أي استفسار عن المنتجات أو الطلبات، تواصل معنا مباشرة.
+</p>
+
+<a
+href="https://wa.me/201000000000"
+target="_blank"
+class="contact-btn">
+💬 تواصل عبر واتساب
+</a>
+
+</div>
+
+</section>
+
+<button class="cart-btn" onclick="openCart()">
+🛒
+<span class="cart-count" id="cartCount">0</span>
+</button>
+
+<a
+class="floating-whatsapp"
+href="https://wa.me/201000000000"
+target="_blank">
+💬
+</a>
+
+<button
+class="top-btn"
+id="topBtn"
+onclick="scrollTo({top:0,behavior:'smooth'})">
+↑
+</button>
+
+<div class="cart-panel" id="cartPanel">
+
+<div class="cart-box">
+
+<div class="cart-head">
+
+<h2>🛒 سلة الطلب</h2>
+
+<button
+class="close-cart"
+onclick="closeCart()">
+×
+</button>
+
+</div>
+
+<div id="cartItems"></div>
+
+<div class="cart-total">
+
+<span>الإجمالي</span>
+
+<span id="cartTotalValue">
+0 جنيه
+</span>
+
+</div>
+
+<div class="cart-form">
+
+<label>الاسم</label>
+<input id="customerName" placeholder="اكتب اسمك">
+
+<label>رقم الهاتف</label>
+<input id="customerPhone" type="tel" placeholder="01000000000">
+
+<label>العنوان</label>
+<input id="customerAddress" placeholder="اكتب عنوان التوصيل">
+
+</div>
+
+<button
+class="checkout"
+id="checkoutBtn"
+onclick="checkout()">
+✅ تأكيد الطلب
+</button>
+
+</div>
+
+</div>
+
+<div
+class="image-viewer"
+id="imageViewer"
+onclick="closeImageViewer()">
+
+<button
+class="viewer-close"
+onclick="closeImageViewer()">
+×
+</button>
+
+<img
+id="viewerImage"
+class="viewer-image"
+alt="صورة المنتج"
+onclick="event.stopPropagation()">
+
+</div>
+
+<footer>
+© 2026 <strong>تمور آل عجلان</strong> - جميع الحقوق محفوظة
+</footer>
+
+<script>
+
+const API_PRODUCTS_URL="/api/products";
+const CART_KEY="alaglan_cart";
+
+let productsCache=[];
+
+
+const $=id=>document.getElementById(id);
+
+
+function esc(v){
+
+return String(v??"")
+.replaceAll("&","&amp;")
+.replaceAll("<","&lt;")
+.replaceAll(">","&gt;")
+.replaceAll('"',"&quot;")
+.replaceAll("'","&#039;");
+
+}
+
+
+function validImage(v){
+
+return /^https?:\/\//i.test(
+String(v||"").trim()
+);
+
+}
+
+
+async function loadProducts(){
+
+try{
+
+const r=await fetch(
+API_PRODUCTS_URL,
+{
+headers:{
+Accept:"application/json"
+},
+cache:"no-store"
+}
+);
+
+if(!r.ok){
+throw new Error("API status "+r.status);
+}
+
+const d=await r.json();
+
+const p=
+Array.isArray(d)
+?d
+:Array.isArray(d.products)
+?d.products
+:[];
+
+productsCache=p.map((x,i)=>({
+
+id:Number(x.id)||i+1,
+
+name:String(x.name||""),
+
+weight:String(x.weight||""),
+
+price:Number(x.price)||0,
+
+badge:String(x.badge||""),
+
+image:String(x.image||""),
+
+stock:Number(x.stock)||0,
+
+active:x.active!==false,
+
+desc:String(x.desc||"")
+
+}));
+
+renderProducts();
+
+}catch(e){
+
+console.error(e);
+
+$("productsGrid").innerHTML=
+`
+<div class="empty-msg">
+❌ تعذر تحميل المنتجات من السيرفر.
+<br><br>
+تأكد أن Backend يعمل على
+<b>/api/products</b>.
+</div>
+`;
+
+$("heroProductsCount").textContent="0";
+
+}
+
+}
+
+
+function renderProducts(){
+
+const p=productsCache.filter(
+x=>x.active===true
+);
+
+$("heroProductsCount").textContent=p.length;
+
+if(!p.length){
+
+$("productsGrid").innerHTML=
+`
+<div class="empty-msg">
+🌴 لا توجد منتجات متاحة حاليًا.
+</div>
+`;
+
+return;
+
+}
+
+
+$("productsGrid").innerHTML=p.map(product=>{
+
+const out=product.stock<=0;
+
+const image=
+validImage(product.image)
+
+?
+
+`
+<img
+class="product-image"
+src="${esc(product.image)}"
+alt="${esc(product.name)}"
+onclick="openImageViewer(this.src)"
+onerror="
+this.style.display='none';
+this.nextElementSibling.style.display='grid'
+">
+
+<div
+class="product-placeholder"
+style="display:none">
+🌴
+</div>
+`
+
+:
+
+`
+<div class="product-placeholder">
+🌴
+</div>
+`;
+
+
+return `
+
+<article class="product-card">
+
+${product.badge?
+`
+<div class="product-badge">
+${esc(product.badge)}
+</div>
+`
+:""}
+
+<div class="product-image-box">
+
+${image}
+
+</div>
+
+<div class="product-content">
+
+<div class="product-top">
+
+<h3 class="product-title">
+🌴 ${esc(product.name)}
+</h3>
+
+<span class="stock ${out?"out":""}">
+${out?"غير متوفر":"متوفر: "+product.stock}
+</span>
+
+</div>
+
+<p class="product-desc">
+${esc(
+product.desc ||
+"جودة ممتازة وطعم أصيل."
+)}
+</p>
+
+<div class="product-details">
+
+<div class="detail">
+
+<span class="detail-icon">⚖️</span>
+
+الوزن:
+
+<strong>
+${esc(product.weight)}
+</strong>
+
+</div>
+
+<div class="detail">
+
+<span class="detail-icon">📦</span>
+
+المخزون:
+
+<strong>
+${product.stock}
+</strong>
+
+</div>
+
+</div>
+
+<div class="price-box">
+
+<span class="price-label">
+السعر
+</span>
+
+<span class="product-price">
+${product.price} جنيه
+</span>
+
+</div>
+
+<div class="product-actions">
+
+<button
+class="add-btn"
+${out?"disabled":""}
+onclick="addToCart(${product.id})">
+
+🛒
+${out?"غير متوفر":"أضف للسلة"}
+
+</button>
+
+<button
+class="order-btn"
+${out?"disabled":""}
+onclick="quickOrder(${product.id})">
+
+⚡ اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+`;
+
+}).join("");
+
+}
+
+
+function getCart(){
+
+try{
+
+return JSON.parse(
+localStorage.getItem(CART_KEY)||"[]"
+);
+
+}catch{
+
+return [];
+
+}
+
+}
+
+
+function saveCart(c){
+
+localStorage.setItem(
+CART_KEY,
+JSON.stringify(c)
+);
+
+}
+
+
+function updateCart(){
+
+const c=getCart();
+
+$("cartCount").textContent=
+c.reduce(
+(s,x)=>s+(Number(x.quantity)||0),
+0
+);
+
+renderCart();
+
+}
+
+
+function addToCart(id){
+
+const p=productsCache.find(
+x=>x.id===Number(id)
+);
+
+if(!p||p.stock<=0){
+
+alert("❌ المنتج غير متوفر");
+
+return;
+
+}
+
+const c=getCart();
+
+const e=c.find(
+x=>x.product_id===p.id
+);
+
+if(e){
+
+if(e.quantity>=p.stock){
+
+alert("⚠️ لا يمكن تجاوز المخزون");
+
+return;
+
+}
+
+e.quantity++;
+
+}else{
+
+c.push({
+
+product_id:p.id,
+
+product_name:p.name,
+
+price:p.price,
+
+weight:p.weight,
+
+quantity:1
+
+});
+
+}
+
+saveCart(c);
+
+updateCart();
+
+alert("✅ تمت إضافة المنتج للسلة");
+
+}
+
+
+function quickOrder(id){
+
+addToCart(id);
+
+if(
+getCart().some(
+x=>x.product_id===Number(id)
+)
+){
+
+openCart();
+
+}
+
+}
+
+
+function openCart(){
+
+$("cartPanel").classList.add("show");
+
+document.body.classList.add("no-scroll");
+
+renderCart();
+
+}
+
+
+function closeCart(){
+
+$("cartPanel").classList.remove("show");
+
+document.body.classList.remove("no-scroll");
+
+}
+
+
+function changeQty(id,d){
+
+const c=getCart();
+
+const e=c.find(
+x=>x.product_id===Number(id)
+);
+
+const p=productsCache.find(
+x=>x.id===Number(id)
+);
+
+if(!e||!p)return;
+
+if(
+d>0 &&
+e.quantity>=p.stock
+){
+
+alert("⚠️ الكمية أكبر من المخزون");
+
+return;
+
+}
+
+e.quantity+=d;
+
+if(e.quantity<=0){
+
+c.splice(
+c.indexOf(e),
+1
+);
+
+}
+
+saveCart(c);
+
+updateCart();
+
+}
+
+
+function removeItem(id){
+
+saveCart(
+getCart().filter(
+x=>x.product_id!==Number(id)
+)
+);
+
+updateCart();
+
+}
+
+
+function renderCart(){
+
+const c=getCart();
+
+const box=$("cartItems");
+
+const btn=$("checkoutBtn");
+
+if(!c.length){
+
+box.innerHTML=
+`
+<div class="cart-empty">
+🛒
+<br><br>
+السلة فارغة حاليًا.
+</div>
+`;
+
+$("cartTotalValue").textContent="0 جنيه";
+
+btn.disabled=true;
+
+return;
+
+}
+
+btn.disabled=false;
+
+let total=0;
+
+box.innerHTML=c.map(x=>{
+
+total+=
+x.price*x.quantity;
+
+return `
+
+<div class="cart-item">
+
+<div class="cart-item-info">
+
+<strong>
+${esc(x.product_name)}
+</strong>
+
+<small>
+${esc(x.weight)}
+</small>
+
+<small>
+${x.price} جنيه × ${x.quantity}
+</small>
+
+</div>
+
+<div class="qty">
+
+<button onclick="changeQty(${x.product_id},1)">
++
+</button>
+
+<b>
+${x.quantity}
+</b>
+
+<button onclick="changeQty(${x.product_id},-1)">
+−
+</button>
+
+<button
+class="remove-item"
+onclick="removeItem(${x.product_id})">
+×
+</button>
+
+</div>
+
+</div>
+
+`;
+
+}).join("");
+
+$("cartTotalValue").textContent=
+total+" جنيه";
+
+}
+
+
+async function checkout(){
+
+const c=getCart();
+
+if(!c.length){
+
+alert("⚠️ السلة فارغة");
+
+return;
+
+}
+
+const name=
+$("customerName").value.trim();
+
+const phone=
+$("customerPhone").value.trim();
+
+const address=
+$("customerAddress").value.trim();
+
+if(!name||!phone||!address){
+
+alert(
+"⚠️ اكتب الاسم ورقم الهاتف والعنوان"
+);
+
+return;
+
+}
+
+const total=
+c.reduce(
+(s,x)=>s+x.price*x.quantity,
+0
+);
+
+try{
+
+const r=await fetch(
+"/api/orders",
+{
+method:"POST",
+headers:{
+"Content-Type":"application/json",
+"Accept":"application/json"
+},
+body:JSON.stringify({
+
+customer_name:name,
+
+phone,
+
+address,
+
+items:c,
+
+total,
+
+status:"جديد",
+
+created_at:
+new Date().toLocaleString("ar-EG")
+
+})
+}
+);
+
+if(!r.ok){
+
+const d=
+await r.json().catch(()=>({}));
+
+throw new Error(
+d.message||
+d.error||
+"تعذر تسجيل الطلب"
+);
+
+}
+
+const d=
+await r.json().catch(()=>({}));
+
+localStorage.removeItem(CART_KEY);
+
+updateCart();
+
+closeCart();
+
+alert(
+"✅ تم تسجيل طلبك بنجاح\n\n"+
+"رقم الطلب: #"+
+(d.id||"جديد")+
+"\nالإجمالي: "+
+total+
+" جنيه"
+);
+
+await loadProducts();
+
+}catch(e){
+
+alert("❌ "+e.message);
+
+}
+
+}
+
+
+function openImageViewer(url){
+
+$("viewerImage").src=url;
+
+$("imageViewer").classList.add("show");
+
+document.body.classList.add("no-scroll");
+
+}
+
+
+function closeImageViewer(){
+
+$("imageViewer").classList.remove("show");
+
+document.body.classList.remove("no-scroll");
+
+}
+
+
+$("cartPanel").addEventListener(
+"click",
+e=>{
+
+if(
+e.target===$("cartPanel")
+){
+
+closeCart();
+
+}
+
+});
+
+
+document.addEventListener(
+"keydown",
+e=>{
+
+if(e.key==="Escape"){
+
+closeCart();
+
+closeImageViewer();
+
+}
+
+});
+
+
+window.addEventListener(
+"scroll",
+()=>{
+
+if(scrollY>500){
+
+$("topBtn").classList.add("show");
+
+}else{
+
+$("topBtn").classList.remove("show");
+
+}
+
+}
+);
+
+
+/*
+   تحديث المنتجات كل 3 ثواني
+   أي تعديل من الأدمن يظهر في الرئيسية
+*/
+
+setInterval(
+loadProducts,
+3000
+);
+
+
+loadProducts();
+
+updateCart();
+
+</script>
+
+</body>
+</html>
