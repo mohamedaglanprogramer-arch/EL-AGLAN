@@ -1,5 +1,5 @@
 {
-  "name": "el-aglan-dates",
+  "name": "el-aglan",
   "version": "1.0.0",
   "description": "تمور آل عجلان",
   "main": "server.js",
@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
+    "express": "^4.21.2"
   }
 }
